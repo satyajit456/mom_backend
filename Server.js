@@ -40,7 +40,7 @@ const productRoutes  = require('./routes/productRoutes');
 
 
 app.get("/test", (req, res) => {
-  res.send("Welcome to the Mom software API Server!");
+  res.send("Welcome to the Mom software API Services!");
 });
 
 

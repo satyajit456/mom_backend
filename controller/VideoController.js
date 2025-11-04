@@ -76,7 +76,7 @@ exports.processVideo = async (req, res) => {
 
     const result = await pollTranscription(transcriptId);
 
-    // ✅ Move file instead of deleting
+    // Move file instead of deleting
     const uploadsDir = path.join(__dirname, "../uploads");
     if (!fs.existsSync(uploadsDir)) fs.mkdirSync(uploadsDir);
 
